@@ -139,6 +139,30 @@ form button {
     cursor: pointer;
 }
 
+/* Uređenje naslovne fotografije */
+main img {
+    display: block;
+    width: 80%;
+    max-width: 850px;
+    height: auto;
+    margin: 25px auto;
+    border-radius: 10px;
+}
+
+/* Uređenje teksta */
+main p {
+    line-height: 1.7;
+    margin: 15px 0;
+    text-align: justify;
+}
+
+/* Naslovi */
+main h2 {
+    margin-top: 30px;
+    margin-bottom: 15px;
+}
+
+
 form button:hover {
     background-color: #244536;
 }
